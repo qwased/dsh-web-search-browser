@@ -40,4 +40,4 @@ Search flow, safety classification and output format are documented in [SKILL.md
 
 ## License
 
-MIT
+MITNC-1.0 — see [LICENSE](LICENSE).

@@ -39,4 +39,4 @@
 
 ## License
 
-MIT
+MITNC-1.0 —— 见 [LICENSE](LICENSE)。
